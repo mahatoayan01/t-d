@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-ivory: #FBF6F1;
+    --bg-blush: #F4EAE2;
+    --wine: #5B1526;
+    --wine-deep: #3E0C18;
+    --gold: #C79A4B;
+    --gold-soft: #DFBD7C;
+    --ink: #1F1719;
+    --muted: #5E4D52;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #FBF6F1;
+    color: #1F1719;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Silk-like subtle scroll & hover transitions inspired by editorial bridal studios */
+@keyframes slowMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: slowMarquee 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes fadeUpSoft {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpSoft 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.arch-mask {
+  border-radius: 999px 999px 18px 18px;
+}
+
+.arch-mask-sm {
+  border-radius: 999px 999px 14px 14px;
+}
